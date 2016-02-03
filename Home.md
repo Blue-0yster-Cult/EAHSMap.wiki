@@ -19,10 +19,13 @@ Unfortunately, we do not host our project on Google play. So you will have to ma
 ### FQA
 
 * Will you ever do an iOS version?
- Not unless someone pays for development of that version
+ 
+Not unless someone pays for development of that version
 
 * Can I modify/fork/re-purpose it?
+
 Yes, this is all released under GPL V2. As long as you follow that, you can do anything you want with it
 
 * Who can answer any other questions not answered on this page?
+
 Anyone from EAHS guidance should be able to help you.
