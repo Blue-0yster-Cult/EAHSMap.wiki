@@ -20,7 +20,7 @@ Unfortunately, we do not host our project on Google play. So you will have to ma
 
 ### Will you ever do an iOS version?
  
-Not unless someone pays for development of that version
+Not unless someone pays for development of that version.
 
 ### Can I modify/fork/re-purpose it?
 
