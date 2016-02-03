@@ -16,7 +16,7 @@ Unfortunately, we do not host our project on Google play. So you will have to ma
 
 * After that, Go to your downloads folder on your device and click and install the App.
 
-## FQA
+## FAQ
 
 ### Will you ever do an iOS version?
  
