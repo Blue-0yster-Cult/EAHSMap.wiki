@@ -16,16 +16,16 @@ Unfortunately, we do not host our project on Google play. So you will have to ma
 
 * After that, Go to your downloads folder on your device and click and install the App.
 
-### FQA
+## FQA
 
-* Will you ever do an iOS version?
+### Will you ever do an iOS version?
  
 Not unless someone pays for development of that version
 
-* Can I modify/fork/re-purpose it?
+### Can I modify/fork/re-purpose it?
 
-Yes, this is all released under GPL V2. As long as you follow that, you can do anything you want with it
+Yes, this is all released under GPL V2. I would be very happy if someone used it for something cool or improved it. As long as you follow GPL V2, you can do anything you want with it.
 
-* Who can answer any other questions not answered on this page?
+### Who can answer any other questions not answered on this page?
 
 Anyone from EAHS guidance should be able to help you.
